@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.pkl
+*.csv
+cache/
+.fastf1-cache/
+fastf1_cache/
+.DS_Store
