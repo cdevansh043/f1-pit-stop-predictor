@@ -2,7 +2,7 @@
 A supervised machine learning system that predicts whether an F1 driver will pit at the end of the **next lap**, using only information available before that lap starts. It is trained on real FastF1 data from the 2023 season and tested on the 2024 season.
 ---
 ## 📌 Overview
-The task is binary classification. For each lap N of a driver's race, the features describe laps up to and including N. The label `pit_next_lap` is 1 if the driver pits on lap N+1. The model is trained on 2023 and evaluated on 2024, so no race, driver or stint appears on both sides. Scaling and SMOTE are fitted on the training data only.
+The task is binary classification. For each lap N of a driver's race, the features describe laps up to and including N. The label `pit_next_lap` is 1 if the driver pits on lap N+1. The model is trained on 2023 and evaluated on 2024, so no race or stint appears on both sides. Scaling and SMOTE are fitted on the training data only.
 Results are compared with a tyre-age baseline: pit when `TyreLife` is at or above a threshold chosen on the 2023 data.
 ---
 ## 📊 Results
